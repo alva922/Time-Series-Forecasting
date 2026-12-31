@@ -1,0 +1,7 @@
+
+# Exclude generated HTML reports from language statistics
+*.html linguist-generated=true
+
+# Exclude generated output directories
+reports/** linguist-generated=true
+outputs/** linguist-generated=true
